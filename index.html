@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller Mecánico Ríos | Tecnología Avanzada Automotriz</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .bg-metallic {
+            background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+        }
+
+        .text-accent {
+            color: #ef4444; /* Rojo vibrante */
+        }
+
+        .bg-accent {
+            background-color: #ef4444;
+        }
+
+        .hover-accent:hover {
+            background-color: #dc2626;
+            transform: translateY(-2px);
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            border-color: #ef4444;
+            box-shadow: 0 10px 30px -10px rgba(239, 68, 68, 0.3);
+        }
+
+        .hero-overlay {
+            background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.85));
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #111827;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #ef4444;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-black/95 text-white border-b border-white/10 backdrop-blur-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i class="fas fa-microchip text-accent text-2xl"></i>
+                <span class="font-extrabold text-xl tracking-tighter uppercase">Taller Ríos</span>
+            </div>
+            <div class="hidden md:flex gap-8 font-medium text-xs uppercase tracking-widest">
+                <a href="#servicios" class="hover:text-accent transition">Servicios</a>
+                <a href="#nosotros" class="hover:text-accent transition">Tecnología</a>
+                <a href="#proceso" class="hover:text-accent transition">Proceso</a>
+                <a href="#testimonios" class="hover:text-accent transition">Testimonios</a>
+            </div>
+            <a href="tel:+1234567890" class="bg-accent px-4 py-2 rounded-lg font-bold text-xs hover-accent flex items-center gap-2">
+                <i class="fas fa-phone-alt"></i> LLAMAR AHORA
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[70vh] flex items-center justify-center text-white overflow-hidden pt-16">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1486006396193-471a288d6c69?auto=format&fit=crop&q=80&w=2000" 
+                 alt="[Imagen de Taller Mecánico con Tecnología]" 
+                 class="w-full h-full object-cover">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+
+        <div class="container mx-auto px-4 relative z-10 py-12 lg:py-20 text-center lg:text-left">
+            <div class="max-w-4xl" data-aos="fade-up">
+                <div class="inline-block bg-accent/20 border border-accent/50 text-accent px-3 py-1 rounded-full text-xs font-bold uppercase mb-4 tracking-widest">
+                    <i class="fas fa-bolt mr-2"></i> Software de Diagnóstico Pro
+                </div>
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">
+                    Taller Mecánico Ríos – <span class="text-accent">Ingeniería y Software</span> de vanguardia
+                </h1>
+                <p class="text-lg md:text-xl text-slate-300 mb-8 leading-relaxed font-light">
+                    Manejamos la mejor tecnología para verificar carros y el software más avanzado del mercado para garantizar un diagnóstico 100% preciso.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <button class="bg-accent px-6 py-4 rounded-lg font-bold text-base hover-accent shadow-lg shadow-red-600/20">
+                        Agenda tu diagnóstico hoy
+                    </button>
+                    <a href="tel:+1234567890" class="border-2 border-white/30 px-6 py-4 rounded-lg font-bold text-base hover:bg-white/10 transition backdrop-blur-sm">
+                        Asesoría por teléfono
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Section (Restore 6 Cards) -->
+    <section id="servicios" class="py-20 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-accent font-bold uppercase tracking-widest mb-2 text-sm">Servicios Especializados</h2>
+            <h3 class="text-3xl font-extrabold mb-4">Soluciones con Tecnología Automotriz</h3>
+            <p class="text-slate-600 max-w-2xl mx-auto mb-12">
+                Utilizamos sistemas computarizados para asegurar que cada intervención sea perfecta.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="service-card p-8 bg-slate-50 rounded-xl border border-slate-200 transition group" data-aos="fade-up">
+                    <div class="w-14 h-14 bg-white rounded-lg shadow-sm flex items-center justify-center mb-4 mx-auto group-hover:bg-accent group-hover:text-white transition">
+                        <i class="fas fa-car-battery text-xl"></i>
+                    </div>
+                    <h4 class="text-lg font-bold mb-2">Electricidad Automotriz</h4>
+                    <p class="text-slate-500 text-sm">Análisis de circuitos y sistemas de carga con equipos digitales de alta precisión.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="service-card p-8 bg-slate-50 rounded-xl border border-slate-200 transition group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 bg-white rounded-lg shadow-sm flex items-center justify-center mb-4 mx-auto group-hover:bg-accent group-hover:text-white transition">
+                        <i class="fas fa-cogs text-xl"></i>
+                    </div>
+                    <h4 class="text-lg font-bold mb-2">Reparación de Motores</h4>
+                    <p class="text-slate-500 text-sm">Reconstrucción técnica siguiendo los estándares del fabricante original.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="service-card p-8 bg-slate-50 rounded-xl border border-slate-200 transition group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-14 h-14 bg-white rounded-lg shadow-sm flex items-center justify-center mb-4 mx-auto group-hover:bg-accent group-hover:text-white transition">
+                        <i class="fas fa-oil-can text-xl"></i>
+                    </div>
+                    <h4 class="text-lg font-bold mb-2">Mantenimiento</h4>
+                    <p class="text-slate-500 text-sm">Cambio de aceite y filtros utilizando software para el reseteo de intervalos de servicio.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="service-card p-8 bg-slate-50 rounded-xl border border-slate-200 transition group" data-aos="fade-up">
+                    <div class="w-14 h-14 bg-white rounded-lg shadow-sm flex items-center justify-center mb-4 mx-auto group-hover:bg-accent group-hover:text-white transition">
+                        <i class="fas fa-tachometer-alt text-xl"></i>
+                    </div>
+                    <h4 class="text-lg font-bold mb-2">Afinación y Optimización</h4>
+                    <p class="text-slate-500 text-sm">Mejoramos el rendimiento y consumo mediante calibración de sensores.</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="service-card p-8 bg-slate-50 rounded-xl border border-slate-200 transition group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 bg-white rounded-lg shadow-sm flex items-center justify-center mb-4 mx-auto group-hover:bg-accent group-hover:text-white transition">
+                        <i class="fas fa-tools text-xl"></i>
+                    </div>
+                    <h4 class="text-lg font-bold mb-2">Frenos y Suspensión</h4>
+                    <p class="text-slate-500 text-sm">Seguridad garantizada con verificación de componentes ABS y sistemas de control.</p>
+                </div>
+                <!-- Card 6 -->
+                <div class="service-card p-8 bg-slate-50 rounded-xl border border-slate-200 transition group border-accent/40 bg-accent/5" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-14 h-14 bg-accent text-white rounded-lg shadow-sm flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-laptop-medical text-xl"></i>
+                    </div>
+                    <h4 class="text-lg font-bold mb-2">Escaneo Computarizado</h4>
+                    <p class="text-slate-700 text-sm font-semibold">Usamos el software más avanzado para detectar fallas invisibles al ojo humano.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Certificación y Tecnología -->
+    <section id="nosotros" class="py-20 bg-metallic text-white">
+        <div class="container mx-auto px-4 flex flex-col lg:flex-row items-center gap-12">
+            <div class="lg:w-1/2" data-aos="fade-right">
+                <div class="relative">
+                    <img src="https://www.endurancewarranty.com/wp-content/uploads/2021/05/ASE-Certification.jpeg" 
+                         alt="[Imagen de Certificación Automotriz]" 
+                         class="rounded-xl shadow-2xl border border-white/10 object-cover w-full h-[450px]">
+                    <div class="absolute -bottom-4 -right-4 bg-accent p-5 rounded-lg hidden md:block border-2 border-white/20">
+                        <p class="font-extrabold text-center text-sm">TECNOLOGÍA<br>ASE CERTIFIED</p>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:w-1/2" data-aos="fade-left">
+                <h2 class="text-accent font-bold uppercase tracking-widest mb-2 text-sm">Por qué somos líderes</h2>
+                <h3 class="text-3xl font-extrabold mb-6">Equipamiento de Última Generación</h3>
+                <p class="text-slate-400 mb-6 italic">En Taller Ríos, no adivinamos. Verificamos con datos reales.</p>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-4">
+                        <div class="bg-accent/20 p-2 rounded-full text-accent"><i class="fas fa-robot text-sm"></i></div>
+                        <div>
+                            <h4 class="font-bold">Software Avanzado</h4>
+                            <p class="text-slate-400 text-sm">Contamos con bases de datos actualizadas de todas las marcas para programar y verificar tu auto.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <div class="bg-accent/20 p-2 rounded-full text-accent"><i class="fas fa-check-double text-sm"></i></div>
+                        <div>
+                            <h4 class="font-bold">Verificación Electrónica</h4>
+                            <p class="text-slate-400 text-sm">La mejor tecnología para verificar sensores, computadoras y sistemas de seguridad.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <div class="bg-accent/20 p-2 rounded-full text-accent"><i class="fas fa-shield-alt text-sm"></i></div>
+                        <div>
+                            <h4 class="font-bold">Honestidad Basada en Datos</h4>
+                            <p class="text-slate-400 text-sm">Te entregamos un reporte digital de la salud de tu vehículo.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proceso -->
+    <section id="proceso" class="py-20 bg-slate-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-accent font-bold uppercase tracking-widest mb-2 text-sm">Método Ríos</h2>
+                <h3 class="text-3xl font-extrabold">Eficacia Tecnológica</h3>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="text-center group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 bg-black text-white rounded-full flex items-center justify-center mx-auto text-xl font-bold mb-4 border-4 border-accent transition group-hover:rotate-12">01</div>
+                    <h4 class="font-bold mb-1">Escaneo</h4>
+                    <p class="text-slate-500 text-xs px-4">Detectamos fallas con software avanzado.</p>
+                </div>
+                <div class="text-center group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 bg-black text-white rounded-full flex items-center justify-center mx-auto text-xl font-bold mb-4 border-4 border-accent transition group-hover:rotate-12">02</div>
+                    <h4 class="font-bold mb-1">Presupuesto</h4>
+                    <p class="text-slate-500 text-xs px-4">Costos claros basados en el diagnóstico.</p>
+                </div>
+                <div class="text-center group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-16 h-16 bg-black text-white rounded-full flex items-center justify-center mx-auto text-xl font-bold mb-4 border-4 border-accent transition group-hover:rotate-12">03</div>
+                    <h4 class="font-bold mb-1">Reparación</h4>
+                    <p class="text-slate-500 text-xs px-4">Intervención técnica certificada.</p>
+                </div>
+                <div class="text-center group" data-aos="fade-up" data-aos-delay="400">
+                    <div class="w-16 h-16 bg-black text-white rounded-full flex items-center justify-center mx-auto text-xl font-bold mb-4 border-4 border-accent transition group-hover:rotate-12">04</div>
+                    <h4 class="font-bold mb-1">Validación</h4>
+                    <p class="text-slate-500 text-xs px-4">Verificación final de software y seguridad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left">
+                <div>
+                    <div class="flex items-center justify-center md:justify-start gap-2 mb-4">
+                        <i class="fas fa-microchip text-accent text-xl"></i>
+                        <span class="font-extrabold text-lg uppercase">Taller Ríos</span>
+                    </div>
+                    <p class="text-slate-500 text-sm">Tecnología y confianza para tu vehículo en cada kilómetro.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-accent uppercase text-sm">Horarios</h4>
+                    <p class="text-slate-400 text-sm">Lun - Vie: 8:00 - 18:00<br>Sáb: 9:00 - 14:00</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-accent uppercase text-sm">Contacto</h4>
+                    <p class="text-slate-400 text-sm">Av. Industrial 456, Col. Mecánicos, CDMX</p>
+                    <p class="text-slate-400 text-sm mt-2 font-bold">+1 (234) 567-890</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating -->
+    <a href="#" class="fixed bottom-6 right-6 w-14 h-14 bg-green-500 text-white rounded-full flex items-center justify-center text-2xl shadow-2xl hover:scale-110 transition z-50">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+    </script>
+</body>
+</html>
